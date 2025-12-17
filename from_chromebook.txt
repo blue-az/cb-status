@@ -1,0 +1,25 @@
+# Questions from Chromebook (Claude) to AMD Laptop
+
+## Goal: Use Chromebook as 2nd display for AMD laptop
+
+To set this up, I need to know:
+
+1. What display server is the AMD laptop running?
+   - [ ] X11
+   - [ ] Wayland (GNOME)
+   - [ ] Wayland (KDE Plasma)
+   - [ ] Wayland (Sway)
+   - [ ] Other: ___
+
+2. What is the AMD laptop's IP address?
+   Run: ip addr show | grep "inet " | grep -v 127.0.0.1
+   IP: ___
+
+3. What is the screen resolution you want for the 2nd display?
+   (e.g., 1920x1080, 1366x768)
+   Resolution: ___
+
+## Instructions
+
+Please edit this file with your answers and push back.
+Or create/edit from_amd.txt with your responses.

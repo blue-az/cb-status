@@ -1,0 +1,7 @@
+{
+  "last_update": "2025-12-17",
+  "chromebook_ready": false,
+  "amd_ready": false,
+  "vnc_server_running": false,
+  "vnc_client_connected": false
+}
